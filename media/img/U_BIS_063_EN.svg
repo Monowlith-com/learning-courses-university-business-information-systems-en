@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<rect width="1200" height="420" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#20252b">
+<text x="48" y="58" font-size="29" font-weight="bold">FinOps and cloud cost management</text>
+<path d="M48 80 H1152" stroke="#b8bfc6" stroke-width="2"/>
+<rect x="48" y="116" width="1104" height="55" fill="#f0f1f2" stroke="#aeb6be"/>
+<text x="60.0" y="150.5" font-size="22" font-weight="bold">Product</text>
+<path d="M324.0 116 v55" stroke="#aeb6be"/>
+<text x="336.0" y="150.5" font-size="22" font-weight="bold">Direct (€)</text>
+<path d="M600.0 116 v55" stroke="#aeb6be"/>
+<text x="612.0" y="150.5" font-size="22" font-weight="bold">Shared (€)</text>
+<path d="M876.0 116 v55" stroke="#aeb6be"/>
+<text x="888.0" y="150.5" font-size="22" font-weight="bold">€/operation</text>
+<rect x="48" y="171" width="1104" height="55" fill="#fff" stroke="#aeb6be"/>
+<text x="60.0" y="205.5" font-size="22" >A</text>
+<path d="M324.0 171 v55" stroke="#aeb6be"/>
+<text x="336.0" y="205.5" font-size="22" >3,000</text>
+<path d="M600.0 171 v55" stroke="#aeb6be"/>
+<text x="612.0" y="205.5" font-size="22" >600</text>
+<path d="M876.0 171 v55" stroke="#aeb6be"/>
+<text x="888.0" y="205.5" font-size="22" >0.30</text>
+<rect x="48" y="226" width="1104" height="55" fill="#fff" stroke="#aeb6be"/>
+<text x="60.0" y="260.5" font-size="22" >B</text>
+<path d="M324.0 226 v55" stroke="#aeb6be"/>
+<text x="336.0" y="260.5" font-size="22" >2,000</text>
+<path d="M600.0 226 v55" stroke="#aeb6be"/>
+<text x="612.0" y="260.5" font-size="22" >400</text>
+<path d="M876.0 226 v55" stroke="#aeb6be"/>
+<text x="888.0" y="260.5" font-size="22" >0.60</text>
+<rect x="48" y="281" width="1104" height="55" fill="#fff" stroke="#aeb6be"/>
+<text x="60.0" y="315.5" font-size="22" >Total</text>
+<path d="M324.0 281 v55" stroke="#aeb6be"/>
+<text x="336.0" y="315.5" font-size="22" >5,000</text>
+<path d="M600.0 281 v55" stroke="#aeb6be"/>
+<text x="612.0" y="315.5" font-size="22" >1,000</text>
+<path d="M876.0 281 v55" stroke="#aeb6be"/>
+<text x="888.0" y="315.5" font-size="22" >0.375</text>
+</g></svg>

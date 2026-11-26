@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<rect width="1200" height="420" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#20252b">
+<text x="48" y="58" font-size="29" font-weight="bold">Hypothesis tests and decision errors</text>
+<path d="M48 80 H1152" stroke="#b8bfc6" stroke-width="2"/>
+<rect x="48" y="116" width="1104" height="55" fill="#f0f1f2" stroke="#aeb6be"/>
+<text x="60.0" y="150.5" font-size="22" font-weight="bold">Decision</text>
+<path d="M416.0 116 v55" stroke="#aeb6be"/>
+<text x="428.0" y="150.5" font-size="22" font-weight="bold">H0 true</text>
+<path d="M784.0 116 v55" stroke="#aeb6be"/>
+<text x="796.0" y="150.5" font-size="22" font-weight="bold">H0 false</text>
+<rect x="48" y="171" width="1104" height="55" fill="#fff" stroke="#aeb6be"/>
+<text x="60.0" y="205.5" font-size="22" >Do not reject</text>
+<path d="M416.0 171 v55" stroke="#aeb6be"/>
+<text x="428.0" y="205.5" font-size="22" >Correct</text>
+<path d="M784.0 171 v55" stroke="#aeb6be"/>
+<text x="796.0" y="205.5" font-size="22" >Type II error</text>
+<rect x="48" y="226" width="1104" height="55" fill="#fff" stroke="#aeb6be"/>
+<text x="60.0" y="260.5" font-size="22" >Reject</text>
+<path d="M416.0 226 v55" stroke="#aeb6be"/>
+<text x="428.0" y="260.5" font-size="22" >Type I error</text>
+<path d="M784.0 226 v55" stroke="#aeb6be"/>
+<text x="796.0" y="260.5" font-size="22" >Correct</text>
+</g></svg>

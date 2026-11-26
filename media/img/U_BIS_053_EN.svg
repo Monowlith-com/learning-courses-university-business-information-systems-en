@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<rect width="1200" height="420" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#20252b">
+<text x="48" y="55" font-size="30" font-weight="bold">Observed purchase rates in the randomised experiment</text>
+<path d="M48 80 H1152" stroke="#b8bfc6" stroke-width="2"/>
+<path d="M100 340.0 L700 340.0" stroke="#d8dde2" stroke-width="1" fill="none" />
+<text x="85" y="346.0" font-size="18" fill="#20252b" text-anchor="end">0%</text>
+<path d="M100 287.5 L700 287.5" stroke="#d8dde2" stroke-width="1" fill="none" />
+<text x="85" y="293.5" font-size="18" fill="#20252b" text-anchor="end">5%</text>
+<path d="M100 235.0 L700 235.0" stroke="#d8dde2" stroke-width="1" fill="none" />
+<text x="85" y="241.0" font-size="18" fill="#20252b" text-anchor="end">10%</text>
+<path d="M100 182.5 L700 182.5" stroke="#d8dde2" stroke-width="1" fill="none" />
+<text x="85" y="188.5" font-size="18" fill="#20252b" text-anchor="end">15%</text>
+<path d="M100 130.0 L700 130.0" stroke="#d8dde2" stroke-width="1" fill="none" />
+<text x="85" y="136.0" font-size="18" fill="#20252b" text-anchor="end">20%</text>
+<path d="M100 130.0 L100 340" stroke="#46515b" stroke-width="2" fill="none" />
+<path d="M100 340 L700 340" stroke="#46515b" stroke-width="2" fill="none" />
+<rect x="185" y="214.0" width="170" height="126" fill="#6e7e8b"/>
+<rect x="450" y="182.5" width="170" height="157.5" fill="#326d99"/>
+<text x="270" y="202.0" font-size="25" fill="#20252b" text-anchor="middle">12%</text>
+<text x="535" y="170.5" font-size="25" fill="#20252b" text-anchor="middle">15%</text>
+<text x="270" y="371" font-size="20" fill="#20252b" text-anchor="middle">Control</text>
+<text x="535" y="371" font-size="20" fill="#20252b" text-anchor="middle">Intervention</text>
+<text x="270" y="396" font-size="17" fill="#20252b" text-anchor="middle">n = 1,000</text>
+<text x="535" y="396" font-size="17" fill="#20252b" text-anchor="middle">n = 1,000</text>
+<text x="755" y="160" font-size="24" fill="#20252b" text-anchor="start">+3 percentage points</text>
+<text x="755" y="205" font-size="23" fill="#20252b" text-anchor="start">+25% relative</text>
+<text x="755" y="257" font-size="20" fill="#20252b" text-anchor="start">95% CI (approximate):</text>
+<text x="755" y="291" font-size="18" fill="#20252b" text-anchor="start">0.01 to 5.99 percentage points</text>
+</g></svg>
