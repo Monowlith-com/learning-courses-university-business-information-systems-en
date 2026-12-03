@@ -182,6 +182,9 @@ license: CC BY-NC-SA 4.0 International
 - [scikit-learn – Tuning the decision threshold for class prediction](https://scikit-learn.org/stable/modules/classification_threshold.html) · Separation of score and decision; threshold validation · Last accessed: 2026-11-25 · [M19-L3](30-M19-L03.md)
 - [NIST – AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) · Voluntary AI risk management framework · Last accessed: 2026-11-29 · Content verified: 2026-11-29 · [Introduction](10-Introduction.md)
 
+- [European Data Protection Board (EDPB) – Data protection basics](https://www.edpb.europa.eu/sme/learn-the-basics/data-protection-basics_en) · [M14-L02](30-M14-L02.md): Processing principles, legal basis and accountability; not a detailed review of Art. 6(4) · Web text reviewed: 2026-12-03; direct HTTP retrieval and current legal review pending · Access date unknown
+- [European Data Protection Board (EDPB) – Be compliant](https://www.edpb.europa.eu/sme/be-compliant/be-compliant_en) · [M14-L02](30-M14-L02.md): Data protection by design and by default; impact assessment for likely high risk · Web text reviewed: 2026-12-03; direct HTTP retrieval and current legal review pending · Access date unknown
+
 ## Review status {#S2}
 
 Curriculum sources establish topic scope, not all individual claims. Subject sources were reviewed at varying levels of depth; comprehensive evidence and direct HTTP checks remain pending. Selected GDPR articles were reviewed in the English Official Journal text; the earlier bilingual retrieval remains documented as incomplete. Search excerpts do not demonstrate successful full retrieval.
